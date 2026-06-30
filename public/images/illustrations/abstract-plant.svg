@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">抽象植物线条插画</title>
+  <desc id="desc">浅绿色背景中用蓝色和绿色线条绘制的抽象植物。</desc>
+  <rect width="1200" height="800" fill="#F0F5EB"/>
+  <path d="M600 690V160" stroke="#223C0B" stroke-width="18"/>
+  <path d="M600 360c-150-50-220-150-210-260 150 54 220 140 210 260zM600 470c170-40 260-136 270-278-170 40-254 132-270 278zM600 580c-130-36-218-118-246-228 150 12 232 90 246 228z" fill="none" stroke="#0B5691" stroke-width="16"/>
+  <circle cx="270" cy="180" r="56" fill="#F8D23D"/>
+  <path d="M160 706h880" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+</svg>

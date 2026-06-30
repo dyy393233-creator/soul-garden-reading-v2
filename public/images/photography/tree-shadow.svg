@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">树影摄影占位图</title>
+  <desc id="desc">浅色墙面上的抽象树影，用线条模拟简洁摄影感。</desc>
+  <rect width="1200" height="800" fill="#F7F3F4"/>
+  <path d="M0 640h1200" stroke="#DBD3C7" stroke-width="90"/>
+  <path d="M180 120c160 170 280 310 360 560M420 80c40 210 110 390 290 610M660 130c-120 190-170 370-110 540" stroke="#223C0B" stroke-opacity=".38" stroke-width="18" fill="none"/>
+</svg>

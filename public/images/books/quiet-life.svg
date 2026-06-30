@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">安静生活主题书单封面</title>
+  <desc id="desc">浅色画报中有窗帘、书页和安静桌面，表现安静生活。</desc>
+  <rect width="1200" height="800" fill="#F7F3F4"/>
+  <path d="M120 90h260v620H120zM410 90h120v620H410z" fill="#DBD3C7"/>
+  <path d="M166 90c46 126 46 492 0 620M452 90c24 130 24 488 0 620" fill="none" stroke="#984525" stroke-opacity=".55" stroke-width="8"/>
+  <rect x="640" y="410" width="310" height="170" fill="#F0F5EB" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <path d="M640 410c96-58 214-58 310 0" fill="none" stroke="#0B5691" stroke-width="12"/>
+  <circle cx="930" cy="190" r="62" fill="#F8D23D"/>
+</svg>

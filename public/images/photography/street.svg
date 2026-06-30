@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">街道摄影占位图</title>
+  <desc id="desc">街道透视线、建筑立面和路灯构成的简洁摄影占位。</desc>
+  <rect width="1200" height="800" fill="#F0F5EB"/>
+  <rect x="90" y="140" width="290" height="450" fill="#DBD3C7"/>
+  <rect x="760" y="100" width="300" height="520" fill="#F7F3F4"/>
+  <path d="M0 800 520 430h160l520 370z" fill="#223C0B"/>
+  <path d="M600 430v370M420 560h360" stroke="#F8D23D" stroke-width="10"/>
+  <path d="M210 220h90M210 310h90M850 210h110M850 320h110" stroke="#092C79" stroke-width="12"/>
+</svg>

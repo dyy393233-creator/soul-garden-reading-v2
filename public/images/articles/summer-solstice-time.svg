@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">夏至过后傍晚光线中的房间</title>
+  <desc id="desc">浅绿色纸面背景上有窗户、太阳、书页和拉长的傍晚光线。</desc>
+  <rect width="1200" height="800" fill="#F0F5EB"/>
+  <rect x="92" y="92" width="1016" height="616" fill="#F7F3F4" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <circle cx="880" cy="190" r="86" fill="#F8D23D"/>
+  <path d="M120 632 920 160l170 0-800 472z" fill="#DBD3C7" opacity=".72"/>
+  <rect x="190" y="156" width="320" height="284" fill="none" stroke="#092C79" stroke-width="16"/>
+  <path d="M350 156v284M190 298h320" stroke="#092C79" stroke-width="8"/>
+  <path d="M612 560c74-42 158-42 232 0v64c-74-42-158-42-232 0z" fill="#0B5691"/>
+  <path d="M612 560c-74-42-158-42-232 0v64c74-42 158-42 232 0z" fill="#223C0B"/>
+  <path d="M205 622h790" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+</svg>

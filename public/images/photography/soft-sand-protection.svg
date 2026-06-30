@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">沙地与安静身影摄影占位图</title>
+  <desc id="desc">非写实、远景化的沙地静卧身影与保护区标记，作为安静情绪摄影占位。</desc>
+  <rect width="1200" height="800" fill="#F7F3F4"/>
+  <rect y="430" width="1200" height="370" fill="#DBD3C7"/>
+  <path d="M0 470c160-46 320-46 480 0s320 46 480 0 180-28 240-22" fill="none" stroke="#984525" stroke-opacity=".28" stroke-width="10"/>
+  <rect x="430" y="546" width="300" height="54" rx="27" fill="#0B5691"/>
+  <circle cx="390" cy="560" r="34" fill="#0B5691"/>
+  <rect x="660" y="506" width="120" height="84" fill="#38A2AC"/>
+  <path d="M700 530h180M700 560h130" stroke="#F7F3F4" stroke-width="10"/>
+  <circle cx="960" cy="190" r="60" fill="#F8D23D"/>
+</svg>

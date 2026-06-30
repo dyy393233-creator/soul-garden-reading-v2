@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">房间秩序主题书籍封面</title>
+  <desc id="desc">网格、书页和小植物构成的房间秩序主题极简封面。</desc>
+  <rect width="900" height="1200" fill="#F0F5EB"/>
+  <g stroke="#172015" stroke-opacity=".18" stroke-width="4">
+    <path d="M120 180h660M120 360h660M120 540h660M120 720h660M120 900h660"/>
+    <path d="M240 120v960M450 120v960M660 120v960"/>
+  </g>
+  <rect x="235" y="360" width="430" height="300" fill="#F7F3F4" stroke="#092C79" stroke-width="14"/>
+  <path d="M360 640c46-130 112-190 198-250" fill="none" stroke="#295327" stroke-width="14"/>
+  <circle cx="610" cy="310" r="52" fill="#F8D23D"/>
+</svg>

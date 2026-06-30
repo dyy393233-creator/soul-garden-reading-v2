@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">两把并排的椅子与傍晚光线</title>
+  <desc id="desc">深绿色画报背景中两把抽象椅子并排，象征友情与离别。</desc>
+  <rect width="1200" height="800" fill="#223C0B"/>
+  <circle cx="922" cy="160" r="70" fill="#F8D23D"/>
+  <path d="M0 620 1200 260v360z" fill="#F7F3F4" opacity=".18"/>
+  <g fill="none" stroke="#F7F3F4" stroke-width="18">
+    <path d="M316 324h214v168H316zM348 492v118M498 492v118"/>
+    <path d="M664 324h214v168H664zM696 492v118M846 492v118"/>
+  </g>
+  <path d="M530 396h134" stroke="#9CB213" stroke-width="12"/>
+  <path d="M160 650h880" stroke="#F7F3F4" stroke-opacity=".25" stroke-width="4"/>
+</svg>

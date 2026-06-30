@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">拼贴画报占位图</title>
+  <desc id="desc">画报风格的拼贴构图，包含书页、窗户、太阳和抽象色块。</desc>
+  <rect width="900" height="1200" fill="#DBD3C7"/>
+  <rect x="80" y="96" width="360" height="480" fill="#F0F5EB"/>
+  <rect x="300" y="360" width="500" height="590" fill="#F7F3F4"/>
+  <rect x="150" y="180" width="210" height="250" fill="none" stroke="#092C79" stroke-width="14"/>
+  <circle cx="680" cy="230" r="70" fill="#F8D23D"/>
+  <path d="M390 770c90-74 210-74 300 0v78c-90-74-210-74-300 0z" fill="#0B5691"/>
+  <path d="M124 984h620" stroke="#223C0B" stroke-width="16"/>
+</svg>

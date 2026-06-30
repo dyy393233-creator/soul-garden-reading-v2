@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">告别主题书籍封面</title>
+  <desc id="desc">极简书籍封面，一扇门、一条路和远处的小太阳表示离别。</desc>
+  <rect width="900" height="1200" fill="#F0F5EB"/>
+  <rect x="150" y="170" width="600" height="860" fill="#F7F3F4" stroke="#172015" stroke-opacity=".18" stroke-width="6"/>
+  <rect x="350" y="320" width="200" height="380" fill="none" stroke="#092C79" stroke-width="20"/>
+  <path d="M450 700 230 1020h440z" fill="#DBD3C7"/>
+  <circle cx="640" cy="260" r="48" fill="#F8D23D"/>
+  <path d="M190 1020h520" stroke="#223C0B" stroke-width="10"/>
+</svg>

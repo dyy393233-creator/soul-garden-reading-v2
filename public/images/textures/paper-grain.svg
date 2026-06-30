@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">纸张纹理占位图</title>
+  <desc id="desc">浅绿色纸张底色上的细小点线纹理。</desc>
+  <rect width="800" height="800" fill="#F0F5EB"/>
+  <g fill="#172015" opacity=".12">
+    <circle cx="80" cy="90" r="3"/><circle cx="220" cy="160" r="2"/><circle cx="390" cy="120" r="3"/><circle cx="620" cy="210" r="2"/>
+    <circle cx="140" cy="360" r="2"/><circle cx="320" cy="430" r="3"/><circle cx="520" cy="380" r="2"/><circle cx="710" cy="520" r="3"/>
+    <circle cx="90" cy="650" r="3"/><circle cx="270" cy="720" r="2"/><circle cx="470" cy="620" r="3"/><circle cx="650" cy="710" r="2"/>
+  </g>
+  <path d="M70 250h260M430 300h220M120 540h300M500 610h170" stroke="#172015" stroke-opacity=".08" stroke-width="4"/>
+</svg>

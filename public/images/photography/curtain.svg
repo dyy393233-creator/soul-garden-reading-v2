@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">窗帘摄影占位图</title>
+  <desc id="desc">米灰和浅粉色竖向布纹构成的窗帘占位视觉。</desc>
+  <rect width="1200" height="800" fill="#F7F3F4"/>
+  <path d="M120 0c60 180 60 620 0 800M300 0c80 200 80 600 0 800M520 0c52 210 52 590 0 800M760 0c72 190 72 610 0 800M980 0c50 200 50 600 0 800" fill="none" stroke="#DBD3C7" stroke-width="72"/>
+</svg>

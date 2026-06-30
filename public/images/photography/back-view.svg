@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">人物背影摄影占位图</title>
+  <desc id="desc">非写实的人物背影剪影面向窗外，作为安全的抽象人物占位。</desc>
+  <rect width="1200" height="800" fill="#F0F5EB"/>
+  <rect x="170" y="90" width="860" height="520" fill="#F7F3F4" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <circle cx="600" cy="360" r="62" fill="#223C0B"/>
+  <path d="M500 650c20-150 50-220 100-220s80 70 100 220z" fill="#223C0B"/>
+  <circle cx="840" cy="190" r="58" fill="#F8D23D"/>
+  <path d="M170 610h860" stroke="#0B5691" stroke-width="14"/>
+</svg>

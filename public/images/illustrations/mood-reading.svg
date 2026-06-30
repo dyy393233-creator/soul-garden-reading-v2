@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">心情阅读插画</title>
+  <desc id="desc">海蓝色背景中的书页、风线和抽象植物，代表心情阅读。</desc>
+  <rect width="1200" height="800" fill="#0B5691"/>
+  <path d="M330 540c90-70 210-70 300 0v88c-90-70-210-70-300 0z" fill="#F7F3F4"/>
+  <path d="M630 540c90-70 210-70 300 0v88c-90-70-210-70-300 0z" fill="#F0F5EB"/>
+  <path d="M210 240c120 56 220 56 340 0M660 250c96 42 184 42 280 0" fill="none" stroke="#38A2AC" stroke-width="18"/>
+  <path d="M450 520c-60-120-28-240 94-360 32 170-4 286-94 360z" fill="none" stroke="#9CB213" stroke-width="14"/>
+  <circle cx="920" cy="176" r="58" fill="#F8D23D"/>
+</svg>

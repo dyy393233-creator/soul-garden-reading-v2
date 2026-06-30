@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">海面摄影占位图</title>
+  <desc id="desc">蓝色海面与水平线构成的极简摄影占位图。</desc>
+  <rect width="1200" height="800" fill="#F0F5EB"/>
+  <rect y="300" width="1200" height="500" fill="#0B5691"/>
+  <path d="M80 390c120 34 220 34 340 0s220-34 340 0 220 34 360 0M120 520c150 28 270 28 420 0s270-28 510 0" fill="none" stroke="#38A2AC" stroke-width="12"/>
+  <circle cx="950" cy="180" r="60" fill="#F8D23D"/>
+</svg>

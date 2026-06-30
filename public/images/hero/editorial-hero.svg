@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">灵魂新艺园首页画报占位图</title>
+  <desc id="desc">明亮画报风格的首页视觉，包含窗口、书页、太阳、风线和植物。</desc>
+  <rect width="1600" height="900" fill="#F0F5EB"/>
+  <rect x="110" y="100" width="560" height="620" fill="#F7F3F4" stroke="#172015" stroke-opacity=".18" stroke-width="5"/>
+  <rect x="780" y="180" width="540" height="420" fill="#092C79"/>
+  <circle cx="1220" cy="150" r="82" fill="#F8D23D"/>
+  <path d="M860 520c120-86 260-86 380 0v96c-120-86-260-86-380 0z" fill="#F0F5EB"/>
+  <path d="M232 250h316M232 380h316M232 510h316" stroke="#0B5691" stroke-width="16"/>
+  <path d="M690 760c-52-192 20-360 190-520" fill="none" stroke="#295327" stroke-width="16"/>
+  <path d="M140 790h1280" stroke="#172015" stroke-opacity=".18" stroke-width="5"/>
+</svg>

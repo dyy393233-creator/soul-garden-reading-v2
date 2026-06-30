@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">散落的草图纸和铅笔</title>
+  <desc id="desc">几何画报风格的创作桌面，有草图纸、铅笔、植物线条和蓝色块面。</desc>
+  <rect width="1200" height="800" fill="#F0F5EB"/>
+  <rect x="110" y="120" width="360" height="480" transform="rotate(-5 290 360)" fill="#F7F3F4" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <rect x="430" y="174" width="380" height="452" transform="rotate(6 620 400)" fill="#DBD3C7" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <path d="M214 360c78-110 146-112 204 0M492 410c98-98 184-96 258 8" fill="none" stroke="#092C79" stroke-width="10"/>
+  <path d="M852 180l54 34-320 408-54-34z" fill="#FF8F07"/>
+  <path d="M906 214l42 26-44 54-42-26z" fill="#172015"/>
+  <path d="M900 580c-84-72-72-180 20-250 38 112 18 196-20 250z" fill="none" stroke="#295327" stroke-width="12"/>
+  <circle cx="240" cy="196" r="42" fill="#F8D23D"/>
+</svg>

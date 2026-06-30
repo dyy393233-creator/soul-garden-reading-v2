@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">建筑局部摄影占位图</title>
+  <desc id="desc">建筑立面、窗格和阴影构成的简洁建筑局部占位图。</desc>
+  <rect width="1200" height="800" fill="#DBD3C7"/>
+  <rect x="180" y="80" width="840" height="640" fill="#F7F3F4"/>
+  <g fill="none" stroke="#092C79" stroke-width="16">
+    <path d="M280 160h180v180H280zM520 160h180v180H520zM760 160h180v180H760zM280 420h180v180H280zM520 420h180v180H520zM760 420h180v180H760z"/>
+  </g>
+  <path d="M180 720 1020 80" stroke="#172015" stroke-opacity=".18" stroke-width="32"/>
+</svg>

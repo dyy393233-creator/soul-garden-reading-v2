@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">极简留白文字画报占位图</title>
+  <desc id="desc">大面积留白中放置小太阳、窗口、细线和少量文字信息的极简海报。</desc>
+  <rect width="900" height="1200" fill="#F0F5EB"/>
+  <path d="M110 104h680v992H110z" fill="none" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <circle cx="690" cy="238" r="52" fill="#F8D23D"/>
+  <rect x="210" y="390" width="270" height="350" fill="none" stroke="#092C79" stroke-width="14"/>
+  <path d="M345 390v350M210 565h270" stroke="#092C79" stroke-width="6"/>
+  <path d="M570 650c68-44 138-44 206 0v70c-68-44-138-44-206 0z" fill="#223C0B"/>
+  <text x="154" y="202" fill="#172015" font-family="Arial, sans-serif" font-size="22" font-weight="700">QUIET READING</text>
+  <text x="154" y="1010" fill="#172015" font-family="Arial, sans-serif" font-size="20">SOUL GARDEN / PLACEHOLDER VISUAL</text>
+</svg>

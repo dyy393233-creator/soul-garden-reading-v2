@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">风、窗户与书页线条插画</title>
+  <desc id="desc">窗口旁的书页被风吹起，配有太阳和植物线条，风格为极简画报插画。</desc>
+  <rect width="1200" height="800" fill="#F0F5EB"/>
+  <rect x="112" y="104" width="380" height="480" fill="#F7F3F4" stroke="#092C79" stroke-width="14"/>
+  <path d="M302 104v480M112 344h380" stroke="#092C79" stroke-width="6"/>
+  <path d="M610 480c88-72 202-72 290 0v90c-88-72-202-72-290 0z" fill="#F7F3F4" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <path d="M610 480c-88-72-202-72-290 0v90c88-72 202-72 290 0z" fill="#DBD3C7" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <path d="M560 230c110 40 216 40 326 0M620 310c96 30 180 30 276 0" fill="none" stroke="#38A2AC" stroke-width="14"/>
+  <path d="M930 640c-80-130-44-278 74-410" fill="none" stroke="#295327" stroke-width="12"/>
+  <circle cx="982" cy="156" r="58" fill="#F8D23D"/>
+</svg>

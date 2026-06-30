@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">静物摄影占位图</title>
+  <desc id="desc">花瓶、书本和小果实组成的简洁静物摄影占位图。</desc>
+  <rect width="1200" height="800" fill="#F7F3F4"/>
+  <rect x="210" y="580" width="780" height="60" fill="#DBD3C7"/>
+  <rect x="320" y="450" width="320" height="90" fill="#092C79"/>
+  <rect x="360" y="390" width="320" height="70" fill="#F0F5EB" stroke="#172015" stroke-opacity=".18" stroke-width="4"/>
+  <path d="M770 310h120l-28 270H798z" fill="#0B5691"/>
+  <path d="M830 310c-58-120-30-200 70-250" fill="none" stroke="#295327" stroke-width="12"/>
+  <circle cx="500" cy="548" r="34" fill="#FF8F07"/>
+</svg>
