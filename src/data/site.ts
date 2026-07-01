@@ -6,9 +6,9 @@ export const siteInfo = {
 };
 
 export const mainNav: NavItem[] = [
-  { label: "每日精选文章", href: "/#daily" },
-  { label: "每周主题书单", href: "/#weekly-books" },
-  { label: "心情阅读", href: "/#mood-reading" },
-  { label: "阅读档案", href: "/#archive" },
+  { label: "每日精选文章", href: "/daily" },
+  { label: "每周主题书单", href: "/weekly" },
+  { label: "心情阅读", href: "/mood" },
+  { label: "阅读档案", href: "/archive" },
   { label: "关于", href: "/about" },
 ];

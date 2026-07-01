@@ -30,6 +30,7 @@
     sans-serif;
   --font-latin-mono: var(--font-geist-mono), "SFMono-Regular", Consolas,
     "Liberation Mono", monospace;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
@@ -58,6 +59,7 @@ body {
   font-family: var(--font-latin-sans), var(--font-cjk-sans);
   font-weight: 400;
   line-height: 1.8;
+  overflow-x: clip;
   text-rendering: geometricPrecision;
 }
 
@@ -76,6 +78,8 @@ button:focus-visible {
   min-height: 100dvh;
   background: var(--paper);
   color: var(--ink);
+  overflow-x: clip;
+  animation: page-background-in 900ms var(--ease-editorial) both;
 }
 
 .site-container {
@@ -198,13 +202,188 @@ button:focus-visible {
   letter-spacing: 0;
 }
 
+.load-logo {
+  animation: editorial-fade-up 900ms var(--ease-editorial) 120ms both;
+}
+
+.motion-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 720ms var(--ease-editorial),
+    transform 720ms var(--ease-editorial);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.motion-reveal[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.stagger-item {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 720ms var(--ease-editorial),
+    transform 720ms var(--ease-editorial);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-visible="true"] > .stagger-item {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.image-reveal {
+  clip-path: inset(0 100% 0 0);
+  overflow: hidden;
+  transition: clip-path 900ms var(--ease-editorial);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.image-reveal[data-direction="up"] {
+  clip-path: inset(100% 0 0 0);
+}
+
+.image-reveal[data-visible="true"] {
+  clip-path: inset(0 0 0 0);
+}
+
+.image-reveal-media {
+  height: 100%;
+  width: 100%;
+  will-change: transform;
+}
+
+.hover-title-shift {
+  transition: transform 520ms var(--ease-editorial);
+}
+
+.group:hover .hover-title-shift {
+  transform: translateX(8px);
+}
+
+.hover-arrow-shift {
+  transition: transform 520ms var(--ease-editorial);
+}
+
+.group:hover .hover-arrow-shift {
+  transform: translateX(6px);
+}
+
+.hover-cover-lift {
+  transition: transform 650ms var(--ease-editorial);
+}
+
+.group:hover .hover-cover-lift {
+  transform: translateY(-8px) rotate(-1deg);
+}
+
 @media (max-width: 640px) {
   :root {
     --page-gutter: 20px;
   }
 
   .type-hero {
-    max-width: 10ch;
+    max-width: 8.4ch;
+    font-size: clamp(3.05rem, 17vw, 4.35rem);
+    line-height: 1;
+    transform: scaleX(0.96);
+  }
+
+  .type-display {
+    font-size: clamp(2.25rem, 11vw, 3.7rem);
+    line-height: 1.04;
+  }
+
+  .type-section {
+    font-size: clamp(1.38rem, 7.2vw, 2rem);
+    line-height: 1.12;
+  }
+
+  .type-body {
+    font-size: 1rem;
+    line-height: 1.82;
+  }
+
+  .type-meta {
+    font-size: 0.75rem;
+  }
+
+  .type-caption {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  .mobile-index-number {
+    font-size: 1.25rem;
+  }
+
+  .motion-reveal,
+  .stagger-item {
+    transform: translateY(16px);
+    transition-duration: 520ms;
+  }
+
+  .image-reveal {
+    transition-duration: 620ms;
+  }
+
+  .image-reveal-media {
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .group:hover .hover-title-shift,
+  .group:hover .hover-arrow-shift,
+  .group:hover .hover-cover-lift {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  .site-root,
+  .load-logo,
+  .motion-reveal,
+  .stagger-item,
+  .image-reveal,
+  .image-reveal[data-direction="up"],
+  .image-reveal-media {
+    clip-path: inset(0 0 0 0) !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@keyframes page-background-in {
+  from {
+    background-color: var(--candle);
+  }
+
+  to {
+    background-color: var(--paper);
+  }
+}
+
+@keyframes editorial-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 

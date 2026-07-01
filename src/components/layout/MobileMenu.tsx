@@ -17,15 +17,7 @@ type MobileMenuProps = {
 };
 
 function isCurrentItem(pathname: string, item: HeaderNavItem) {
-  if (item.href === "/about") {
-    return pathname === "/about";
-  }
-
-  if (pathname === "/" && item.href === "/#daily") {
-    return true;
-  }
-
-  return false;
+  return pathname === item.href || pathname.startsWith(`${item.href}/`);
 }
 
 export function MobileMenu({ items }: MobileMenuProps) {
@@ -57,7 +49,7 @@ export function MobileMenu({ items }: MobileMenuProps) {
     <div className="md:hidden">
       <button
         type="button"
-        className="type-meta flex min-h-11 items-center border-l border-[var(--line-light)] px-4 text-[var(--ink)]"
+        className="type-meta flex min-h-11 min-w-11 items-center justify-center border-l border-[var(--line-light)] px-3 text-[var(--ink)]"
         aria-controls={menuId}
         aria-expanded={isOpen}
         onClick={() => setIsOpen((current) => !current)}
@@ -68,9 +60,9 @@ export function MobileMenu({ items }: MobileMenuProps) {
       {isOpen ? (
         <div
           id={menuId}
-          className="fixed inset-0 z-50 flex min-h-dvh flex-col bg-[var(--klein-blue)] text-[var(--candle)]"
+          className="fixed inset-0 z-50 flex min-h-dvh flex-col overflow-y-auto bg-[var(--klein-blue)] text-[var(--candle)]"
         >
-          <div className="site-container flex min-h-20 items-center justify-between border-b border-[var(--line-dark)]">
+          <div className="site-container flex min-h-18 items-center justify-between border-b border-[var(--line-dark)]">
             <Link
               href="/"
               className="flex min-h-11 flex-col justify-center"
@@ -83,7 +75,7 @@ export function MobileMenu({ items }: MobileMenuProps) {
             </Link>
             <button
               type="button"
-              className="type-meta min-h-11 px-1 text-[var(--lemon)]"
+              className="type-meta min-h-11 min-w-11 px-2 text-[var(--lemon)]"
               onClick={() => setIsOpen(false)}
             >
               CLOSE
@@ -91,7 +83,7 @@ export function MobileMenu({ items }: MobileMenuProps) {
           </div>
 
           <nav
-            className="site-container flex flex-1 flex-col justify-center py-8"
+            className="site-container flex flex-1 flex-col justify-center py-6"
             aria-label="移动端主导航"
           >
             {items.map((item) => {
@@ -101,7 +93,7 @@ export function MobileMenu({ items }: MobileMenuProps) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="group grid min-h-16 grid-cols-[24px_1fr] items-center border-b border-[var(--line-dark)] py-3"
+                  className="group grid min-h-14 grid-cols-[24px_1fr] items-center border-b border-[var(--line-dark)] py-3"
                   aria-current={isCurrent ? "page" : undefined}
                   onClick={() => setIsOpen(false)}
                 >
